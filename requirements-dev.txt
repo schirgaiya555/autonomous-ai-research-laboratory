@@ -1,0 +1,5 @@
+pytest>=8.0.0
+pre-commit>=3.4.0
+ruff>=0.0.279
+black>=24.3.0
+httpx2>=0.30.0
